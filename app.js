@@ -563,7 +563,9 @@
     const width = Math.max(360, Math.min(920, Math.floor(container.getBoundingClientRect().width || container.clientWidth || 920)));
     const height = 360;
     const legendRows = Math.ceil(Math.min(series.length, 10) / 2);
-    const pad = { top: 34 + legendRows * 16, right: 22, bottom: 64, left: 74 };
+    const pad = { top: 34 + legendRows * 16, right: 34, bottom: 64, left: 74 };
+    const legendLeft = series.length > 1 && width < 460 ? 10 : pad.left;
+    const legendStep = Math.min(360, (width - legendLeft) / 2);
     const xMin = Math.min(...series.flatMap((one) => one.points.map((point) => point.periodSort)));
     const xMax = Math.max(...series.flatMap((one) => one.points.map((point) => point.periodSort)));
     let yMin = Math.min(...values);
@@ -635,11 +637,12 @@
       .map((one, index) => {
         const row = Math.floor(index / 2);
         const col = index % 2;
-        const lx = pad.left + col * 360;
+        const lx = legendLeft + col * legendStep;
         const ly = 18 + row * 16;
         return `<g class="legend" transform="translate(${lx},${ly})">
           <rect width="10" height="10" rx="2" fill="${one.color}"></rect>
-          <text x="16" y="10">${escapeHtml(one.name.slice(0, 38))}</text>
+          <title>${escapeHtml(one.name)}</title>
+          <text x="16" y="10">${escapeHtml(one.name)}</text>
         </g>`;
       })
       .join("");
@@ -652,6 +655,15 @@
         ${legend}
       </svg>
     `;
+    if (series.length > 1) {
+      container.querySelectorAll(".legend text").forEach((label) => {
+        const full = label.textContent;
+        let length = full.length;
+        while (length > 1 && label.getComputedTextLength() > legendStep - 24) {
+          label.textContent = full.slice(0, --length) + "...";
+        }
+      });
+    }
     container.querySelectorAll("[data-chart-point]").forEach((node) => {
       const selectPoint = () => {
         state.selectedChartPoints[node.dataset.chartId] = {

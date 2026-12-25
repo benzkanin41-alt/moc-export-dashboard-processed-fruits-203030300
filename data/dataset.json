@@ -12,7 +12,7 @@
     "latest_period": "2026-10",
     "latest_year": 2026,
     "latest_month": 10,
-    "generated_on": "2026-11-27",
+    "generated_on": "2026-12-12",
     "source_urls": {
       "search_product_export": "https://tradereport.moc.go.th/th/searchproductexport",
       "report_structure_export": "https://tradereport.moc.go.th/th/stat/reportcomcodeexport02",
@@ -24,7 +24,9 @@
     "lookup_name_th": "203030300 : ผลไม้แปรรูปอื่น ๆ",
     "lookup_name_en": "203030300 Other prepared or preserved fruits",
     "parent_lookup_name_th": "203030000 : ผลไม้แปรรูป",
-    "empty_probe_periods_after_latest": [],
+    "empty_probe_periods_after_latest": [
+      "2026-11"
+    ],
     "title": "Dashboard ยอดส่งออกผลไม้แปรรูปอื่น ๆ",
     "hsCode": "203030300",
     "hsName": "203030300 : ผลไม้แปรรูปอื่น ๆ",
@@ -34,7 +36,7 @@
     "endpoint": "https://tradereport.moc.go.th/api/exportcommoditycountries?year={year}&month={month}&com_code=203030300&limit=1000",
     "source": "Thailand's Trade Statistic, Ministry of Commerce",
     "sourceNote": "ข้อมูลจาก MOC Open Data API: ตลาดส่งออกตามโครงสร้างสินค้ากระทรวงพาณิชย์",
-    "fetchedAtUtc": "2026-11-27",
+    "fetchedAtUtc": "2026-12-12",
     "startPeriod": "2021-01",
     "latestPeriod": "2026-10",
     "latestYear": 2026,
@@ -112463,12 +112465,12 @@
       "continent_id": "1A",
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
-      "quantity": 587.241,
-      "acc_quantity": 889.234,
-      "value_usd": 1446191.0645,
-      "acc_value_usd": 1976852.3082,
-      "value_baht": 44828886.0,
-      "acc_value_baht": 61312657.0
+      "quantity": 587.33,
+      "acc_quantity": 889.323,
+      "value_usd": 1446515.7962,
+      "acc_value_usd": 1977177.0399,
+      "value_baht": 44838952.0,
+      "acc_value_baht": 61322723.0
     },
     {
       "period": "2026-02",
@@ -114027,12 +114029,12 @@
       "continent_id": "1A",
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
-      "quantity": 436.628,
-      "acc_quantity": 869.829,
-      "value_usd": 1548593.8883,
-      "acc_value_usd": 3110522.8298,
-      "value_baht": 47900177.0,
-      "acc_value_baht": 96351248.0
+      "quantity": 446.628,
+      "acc_quantity": 879.829,
+      "value_usd": 1589573.9281,
+      "acc_value_usd": 3151502.8696,
+      "value_baht": 49167747.0,
+      "acc_value_baht": 97618818.0
     },
     {
       "period": "2026-03",
@@ -114045,11 +114047,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 513.391,
-      "acc_quantity": 1402.625,
+      "acc_quantity": 1402.714,
       "value_usd": 1344940.4494,
-      "acc_value_usd": 3321792.7576,
+      "acc_value_usd": 3322117.4893,
       "value_baht": 41600891.0,
-      "acc_value_baht": 102913548.0
+      "acc_value_baht": 102923614.0
     },
     {
       "period": "2026-03",
@@ -115636,23 +115638,6 @@
       "period": "2026-04",
       "year": 2026,
       "month": 4,
-      "country_code": "CN",
-      "country_name_th": "จีน",
-      "country_name_en": "CHINA",
-      "continent_id": "1A",
-      "continent_name": "ทวีปเอเชีย",
-      "unit": "เมตริกตัน",
-      "quantity": 480.203,
-      "acc_quantity": 5630.53,
-      "value_usd": 3253550.2553,
-      "acc_value_usd": 35355191.6861,
-      "value_baht": 105318723.0,
-      "acc_value_baht": 1101382533.0
-    },
-    {
-      "period": "2026-04",
-      "year": 2026,
-      "month": 4,
       "country_code": "IN",
       "country_name_th": "อินเดีย",
       "country_name_en": "INDIA",
@@ -115660,11 +115645,28 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 880.53,
-      "acc_quantity": 1750.359,
+      "acc_quantity": 1760.359,
       "value_usd": 3178920.9916,
-      "acc_value_usd": 6289443.8214,
+      "acc_value_usd": 6330423.8612,
       "value_baht": 102902944.0,
-      "acc_value_baht": 199254192.0
+      "acc_value_baht": 200521762.0
+    },
+    {
+      "period": "2026-04",
+      "year": 2026,
+      "month": 4,
+      "country_code": "CN",
+      "country_name_th": "จีน",
+      "country_name_en": "CHINA",
+      "continent_id": "1A",
+      "continent_name": "ทวีปเอเชีย",
+      "unit": "เมตริกตัน",
+      "quantity": 467.333,
+      "acc_quantity": 5617.66,
+      "value_usd": 2458286.156,
+      "acc_value_usd": 34559927.5868,
+      "value_baht": 79575706.0,
+      "acc_value_baht": 1075639516.0
     },
     {
       "period": "2026-04",
@@ -115745,11 +115747,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 684.059,
-      "acc_quantity": 2086.684,
+      "acc_quantity": 2086.773,
       "value_usd": 1245452.3579,
-      "acc_value_usd": 4567245.1155,
+      "acc_value_usd": 4567569.8472,
       "value_baht": 40315791.0,
-      "acc_value_baht": 143229339.0
+      "acc_value_baht": 143239405.0
     },
     {
       "period": "2026-04",
@@ -115829,12 +115831,12 @@
       "continent_id": "1A",
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
-      "quantity": 235.565,
-      "acc_quantity": 1113.01,
-      "value_usd": 640266.4783,
-      "acc_value_usd": 2625636.6727,
-      "value_baht": 20725682.0,
-      "acc_value_baht": 82280597.0
+      "quantity": 235.569,
+      "acc_quantity": 1113.014,
+      "value_usd": 640341.1452,
+      "acc_value_usd": 2625711.3396,
+      "value_baht": 20728099.0,
+      "acc_value_baht": 82283014.0
     },
     {
       "period": "2026-04",
@@ -115880,12 +115882,12 @@
       "continent_id": "1B",
       "continent_name": "ทวีปยุโรป",
       "unit": "เมตริกตัน",
-      "quantity": 121.457,
-      "acc_quantity": 481.359,
-      "value_usd": 473432.2421,
-      "acc_value_usd": 2040833.2272,
-      "value_baht": 15325191.0,
-      "acc_value_baht": 63903545.0
+      "quantity": 121.392,
+      "acc_quantity": 481.294,
+      "value_usd": 472907.9977,
+      "acc_value_usd": 2040308.9828,
+      "value_baht": 15308221.0,
+      "acc_value_baht": 63886575.0
     },
     {
       "period": "2026-04",
@@ -117428,11 +117430,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 908.434,
-      "acc_quantity": 6538.964,
+      "acc_quantity": 6526.094,
       "value_usd": 7290043.7363,
-      "acc_value_usd": 42645235.4224,
+      "acc_value_usd": 41849971.3231,
       "value_baht": 232534170.0,
-      "acc_value_baht": 1333916703.0
+      "acc_value_baht": 1308173686.0
     },
     {
       "period": "2026-05",
@@ -117462,11 +117464,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 725.066,
-      "acc_quantity": 2475.425,
+      "acc_quantity": 2485.425,
       "value_usd": 2197965.2327,
-      "acc_value_usd": 8487409.0541,
+      "acc_value_usd": 8528389.0939,
       "value_baht": 70109596.0,
-      "acc_value_baht": 269363788.0
+      "acc_value_baht": 270631358.0
     },
     {
       "period": "2026-05",
@@ -117496,11 +117498,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 937.473,
-      "acc_quantity": 3024.157,
+      "acc_quantity": 3024.246,
       "value_usd": 1326602.6804,
-      "acc_value_usd": 5893847.7959,
+      "acc_value_usd": 5894172.5276,
       "value_baht": 42315309.0,
-      "acc_value_baht": 185544648.0
+      "acc_value_baht": 185554714.0
     },
     {
       "period": "2026-05",
@@ -117530,11 +117532,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 383.997,
-      "acc_quantity": 1497.007,
+      "acc_quantity": 1497.011,
       "value_usd": 1273124.5711,
-      "acc_value_usd": 3898761.2438,
+      "acc_value_usd": 3898835.9107,
       "value_baht": 40609491.0,
-      "acc_value_baht": 122890088.0
+      "acc_value_baht": 122892505.0
     },
     {
       "period": "2026-05",
@@ -117666,11 +117668,11 @@
       "continent_name": "ทวีปยุโรป",
       "unit": "เมตริกตัน",
       "quantity": 107.399,
-      "acc_quantity": 588.758,
+      "acc_quantity": 588.693,
       "value_usd": 524624.845,
-      "acc_value_usd": 2565458.0722,
+      "acc_value_usd": 2564933.8278,
       "value_baht": 16734221.0,
-      "acc_value_baht": 80637766.0
+      "acc_value_baht": 80620796.0
     },
     {
       "period": "2026-05",
@@ -119315,11 +119317,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 1176.305,
-      "acc_quantity": 7715.269,
+      "acc_quantity": 7702.399,
       "value_usd": 10623966.5232,
-      "acc_value_usd": 53269201.9456,
+      "acc_value_usd": 52473937.8463,
       "value_baht": 343942417.0,
-      "acc_value_baht": 1677859120.0
+      "acc_value_baht": 1652116103.0
     },
     {
       "period": "2026-06",
@@ -119366,11 +119368,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 621.712,
-      "acc_quantity": 3097.137,
+      "acc_quantity": 3107.137,
       "value_usd": 1772395.2418,
-      "acc_value_usd": 10259804.2959,
+      "acc_value_usd": 10300784.3357,
       "value_baht": 57379878.0,
-      "acc_value_baht": 326743666.0
+      "acc_value_baht": 328011236.0
     },
     {
       "period": "2026-06",
@@ -119450,12 +119452,12 @@
       "continent_id": "1C",
       "continent_name": "ทวีปอเมริกาเหนือ",
       "unit": "เมตริกตัน",
-      "quantity": 418.998,
-      "acc_quantity": 1956.809,
-      "value_usd": 1295583.7674,
-      "acc_value_usd": 7662313.2364,
-      "value_baht": 41943488.0,
-      "acc_value_baht": 242232775.0
+      "quantity": 419.943,
+      "acc_quantity": 1957.754,
+      "value_usd": 1300371.7468,
+      "acc_value_usd": 7667101.2158,
+      "value_baht": 42098495.0,
+      "acc_value_baht": 242387782.0
     },
     {
       "period": "2026-06",
@@ -119467,12 +119469,12 @@
       "continent_id": "1A",
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
-      "quantity": 788.192,
-      "acc_quantity": 3812.349,
-      "value_usd": 1291269.1892,
-      "acc_value_usd": 7185116.9851,
-      "value_baht": 41803807.0,
-      "acc_value_baht": 227348455.0
+      "quantity": 788.155,
+      "acc_quantity": 3812.401,
+      "value_usd": 1291323.399,
+      "acc_value_usd": 7185495.9266,
+      "value_baht": 41805562.0,
+      "acc_value_baht": 227360276.0
     },
     {
       "period": "2026-06",
@@ -119519,11 +119521,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 222.228,
-      "acc_quantity": 1719.235,
+      "acc_quantity": 1719.239,
       "value_usd": 700865.4728,
-      "acc_value_usd": 4599626.7166,
+      "acc_value_usd": 4599701.3835,
       "value_baht": 22689959.0,
-      "acc_value_baht": 145580047.0
+      "acc_value_baht": 145582464.0
     },
     {
       "period": "2026-06",
@@ -119604,11 +119606,11 @@
       "continent_name": "ทวีปยุโรป",
       "unit": "เมตริกตัน",
       "quantity": 81.522,
-      "acc_quantity": 670.28,
+      "acc_quantity": 670.215,
       "value_usd": 339080.8733,
-      "acc_value_usd": 2904538.9455,
+      "acc_value_usd": 2904014.7011,
       "value_baht": 10977472.0,
-      "acc_value_baht": 91615238.0
+      "acc_value_baht": 91598268.0
     },
     {
       "period": "2026-06",
@@ -121287,11 +121289,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 852.408,
-      "acc_quantity": 8567.677,
+      "acc_quantity": 8554.807,
       "value_usd": 6128378.9061,
-      "acc_value_usd": 59397580.8517,
+      "acc_value_usd": 58602316.7524,
       "value_baht": 198879378.0,
-      "acc_value_baht": 1876738498.0
+      "acc_value_baht": 1850995481.0
     },
     {
       "period": "2026-07",
@@ -121304,11 +121306,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 924.78,
-      "acc_quantity": 4021.917,
+      "acc_quantity": 4031.917,
       "value_usd": 2087432.9625,
-      "acc_value_usd": 12347237.2584,
+      "acc_value_usd": 12388217.2982,
       "value_baht": 67741792.0,
-      "acc_value_baht": 394485458.0
+      "acc_value_baht": 395753028.0
     },
     {
       "period": "2026-07",
@@ -121355,11 +121357,11 @@
       "continent_name": "ทวีปอเมริกาเหนือ",
       "unit": "เมตริกตัน",
       "quantity": 342.979,
-      "acc_quantity": 2299.788,
+      "acc_quantity": 2300.733,
       "value_usd": 1613710.6577,
-      "acc_value_usd": 9276023.8941,
+      "acc_value_usd": 9280811.8735,
       "value_baht": 52368461.0,
-      "acc_value_baht": 294601236.0
+      "acc_value_baht": 294756243.0
     },
     {
       "period": "2026-07",
@@ -121406,11 +121408,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 773.849,
-      "acc_quantity": 4586.198,
+      "acc_quantity": 4586.25,
       "value_usd": 1200936.7312,
-      "acc_value_usd": 8386053.7163,
+      "acc_value_usd": 8386432.6578,
       "value_baht": 38973039.0,
-      "acc_value_baht": 266321494.0
+      "acc_value_baht": 266333315.0
     },
     {
       "period": "2026-07",
@@ -121474,11 +121476,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 237.817,
-      "acc_quantity": 1957.052,
+      "acc_quantity": 1957.056,
       "value_usd": 644547.5497,
-      "acc_value_usd": 5244174.2663,
+      "acc_value_usd": 5244248.9332,
       "value_baht": 20916986.0,
-      "acc_value_baht": 166497033.0
+      "acc_value_baht": 166499450.0
     },
     {
       "period": "2026-07",
@@ -121525,11 +121527,11 @@
       "continent_name": "ทวีปยุโรป",
       "unit": "เมตริกตัน",
       "quantity": 148.326,
-      "acc_quantity": 818.606,
+      "acc_quantity": 818.541,
       "value_usd": 615235.947,
-      "acc_value_usd": 3519774.8925,
+      "acc_value_usd": 3519250.6481,
       "value_baht": 19965760.0,
-      "acc_value_baht": 111580998.0
+      "acc_value_baht": 111564028.0
     },
     {
       "period": "2026-07",
@@ -123310,11 +123312,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 855.871,
-      "acc_quantity": 9423.548,
+      "acc_quantity": 9410.678,
       "value_usd": 6558471.1037,
-      "acc_value_usd": 65956051.9554,
+      "acc_value_usd": 65160787.8561,
       "value_baht": 219318553.0,
-      "acc_value_baht": 2096057051.0
+      "acc_value_baht": 2070314034.0
     },
     {
       "period": "2026-08",
@@ -123327,11 +123329,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 1828.244,
-      "acc_quantity": 5850.161,
+      "acc_quantity": 5860.161,
       "value_usd": 4335517.711,
-      "acc_value_usd": 16682754.9694,
+      "acc_value_usd": 16723735.0092,
       "value_baht": 144981880.0,
-      "acc_value_baht": 539467338.0
+      "acc_value_baht": 540734908.0
     },
     {
       "period": "2026-08",
@@ -123429,11 +123431,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 860.928,
-      "acc_quantity": 5447.126,
+      "acc_quantity": 5447.178,
       "value_usd": 1279508.7699,
-      "acc_value_usd": 9665562.4862,
+      "acc_value_usd": 9665941.4277,
       "value_baht": 42787413.0,
-      "acc_value_baht": 309108907.0
+      "acc_value_baht": 309120728.0
     },
     {
       "period": "2026-08",
@@ -123446,11 +123448,11 @@
       "continent_name": "ทวีปอเมริกาเหนือ",
       "unit": "เมตริกตัน",
       "quantity": 261.384,
-      "acc_quantity": 2561.172,
+      "acc_quantity": 2562.117,
       "value_usd": 1249269.2387,
-      "acc_value_usd": 10525293.1328,
+      "acc_value_usd": 10530081.1122,
       "value_baht": 41776188.0,
-      "acc_value_baht": 336377424.0
+      "acc_value_baht": 336532431.0
     },
     {
       "period": "2026-08",
@@ -123480,11 +123482,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 351.784,
-      "acc_quantity": 2308.836,
+      "acc_quantity": 2308.84,
       "value_usd": 1016353.1945,
-      "acc_value_usd": 6260527.4608,
+      "acc_value_usd": 6260602.1277,
       "value_baht": 33987359.0,
-      "acc_value_baht": 200484392.0
+      "acc_value_baht": 200486809.0
     },
     {
       "period": "2026-08",
@@ -123531,11 +123533,11 @@
       "continent_name": "ทวีปยุโรป",
       "unit": "เมตริกตัน",
       "quantity": 96.803,
-      "acc_quantity": 915.409,
+      "acc_quantity": 915.344,
       "value_usd": 501861.9042,
-      "acc_value_usd": 4021636.7967,
+      "acc_value_usd": 4021112.5523,
       "value_baht": 16782513.0,
-      "acc_value_baht": 128363511.0
+      "acc_value_baht": 128346541.0
     },
     {
       "period": "2026-08",
@@ -125367,11 +125369,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 2358.195,
-      "acc_quantity": 8208.356,
+      "acc_quantity": 8218.356,
       "value_usd": 5640065.4241,
-      "acc_value_usd": 22322820.3935,
+      "acc_value_usd": 22363800.4333,
       "value_baht": 184138548.0,
-      "acc_value_baht": 723605886.0
+      "acc_value_baht": 724873456.0
     },
     {
       "period": "2026-09",
@@ -125384,11 +125386,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 717.091,
-      "acc_quantity": 10140.639,
+      "acc_quantity": 10127.769,
       "value_usd": 3045247.1953,
-      "acc_value_usd": 69001299.1507,
+      "acc_value_usd": 68206035.0514,
       "value_baht": 99422144.0,
-      "acc_value_baht": 2195479195.0
+      "acc_value_baht": 2169736178.0
     },
     {
       "period": "2026-09",
@@ -125435,11 +125437,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 304.105,
-      "acc_quantity": 2612.941,
+      "acc_quantity": 2612.945,
       "value_usd": 1331974.0382,
-      "acc_value_usd": 7592501.499,
+      "acc_value_usd": 7592576.1659,
       "value_baht": 43486688.0,
-      "acc_value_baht": 243971080.0
+      "acc_value_baht": 243973497.0
     },
     {
       "period": "2026-09",
@@ -125452,11 +125454,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 767.935,
-      "acc_quantity": 6215.061,
+      "acc_quantity": 6215.113,
       "value_usd": 1323386.2409,
-      "acc_value_usd": 10988948.7271,
+      "acc_value_usd": 10989327.6686,
       "value_baht": 43206311.0,
-      "acc_value_baht": 352315218.0
+      "acc_value_baht": 352327039.0
     },
     {
       "period": "2026-09",
@@ -125520,11 +125522,11 @@
       "continent_name": "ทวีปอเมริกาเหนือ",
       "unit": "เมตริกตัน",
       "quantity": 224.455,
-      "acc_quantity": 2785.627,
+      "acc_quantity": 2786.572,
       "value_usd": 1076271.6895,
-      "acc_value_usd": 11601564.8223,
+      "acc_value_usd": 11606352.8017,
       "value_baht": 35138441.0,
-      "acc_value_baht": 371515865.0
+      "acc_value_baht": 371670872.0
     },
     {
       "period": "2026-09",
@@ -125707,11 +125709,11 @@
       "continent_name": "ทวีปยุโรป",
       "unit": "เมตริกตัน",
       "quantity": 71.75,
-      "acc_quantity": 987.159,
+      "acc_quantity": 987.094,
       "value_usd": 324723.0027,
-      "acc_value_usd": 4346359.7994,
+      "acc_value_usd": 4345835.555,
       "value_baht": 10601654.0,
-      "acc_value_baht": 138965165.0
+      "acc_value_baht": 138948195.0
     },
     {
       "period": "2026-09",
@@ -127509,11 +127511,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 842.434,
-      "acc_quantity": 10983.073,
+      "acc_quantity": 10970.203,
       "value_usd": 7454266.056,
-      "acc_value_usd": 76455565.2067,
+      "acc_value_usd": 75660301.1074,
       "value_baht": 246130920.0,
-      "acc_value_baht": 2441610115.0
+      "acc_value_baht": 2415867098.0
     },
     {
       "period": "2026-10",
@@ -127526,11 +127528,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 1389.172,
-      "acc_quantity": 9597.528,
+      "acc_quantity": 9607.528,
       "value_usd": 3181320.43,
-      "acc_value_usd": 25504140.8235,
+      "acc_value_usd": 25545120.8633,
       "value_baht": 105043383.0,
-      "acc_value_baht": 828649269.0
+      "acc_value_baht": 829916839.0
     },
     {
       "period": "2026-10",
@@ -127611,11 +127613,11 @@
       "continent_name": "ทวีปอเมริกาเหนือ",
       "unit": "เมตริกตัน",
       "quantity": 285.41,
-      "acc_quantity": 3071.037,
+      "acc_quantity": 3071.982,
       "value_usd": 1298958.29,
-      "acc_value_usd": 12900523.1123,
+      "acc_value_usd": 12905311.0917,
       "value_baht": 42890044.0,
-      "acc_value_baht": 414405909.0
+      "acc_value_baht": 414560916.0
     },
     {
       "period": "2026-10",
@@ -127645,11 +127647,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 545.989,
-      "acc_quantity": 6761.05,
+      "acc_quantity": 6761.102,
       "value_usd": 1127058.7668,
-      "acc_value_usd": 12116007.4939,
+      "acc_value_usd": 12116386.4354,
       "value_baht": 37214128.0,
-      "acc_value_baht": 389529346.0
+      "acc_value_baht": 389541167.0
     },
     {
       "period": "2026-10",
@@ -127679,11 +127681,11 @@
       "continent_name": "ทวีปเอเชีย",
       "unit": "เมตริกตัน",
       "quantity": 401.677,
-      "acc_quantity": 3014.618,
+      "acc_quantity": 3014.622,
       "value_usd": 1015467.188,
-      "acc_value_usd": 8607968.687,
+      "acc_value_usd": 8608043.3539,
       "value_baht": 33529508.0,
-      "acc_value_baht": 277500588.0
+      "acc_value_baht": 277503005.0
     },
     {
       "period": "2026-10",
@@ -127798,11 +127800,11 @@
       "continent_name": "ทวีปยุโรป",
       "unit": "เมตริกตัน",
       "quantity": 87.726,
-      "acc_quantity": 1074.885,
+      "acc_quantity": 1074.82,
       "value_usd": 452530.5888,
-      "acc_value_usd": 4798890.3882,
+      "acc_value_usd": 4798366.1438,
       "value_baht": 14942017.0,
-      "acc_value_baht": 153907182.0
+      "acc_value_baht": 153890212.0
     },
     {
       "period": "2026-10",
@@ -130385,9 +130387,9 @@
       "period": "2026-02",
       "year": 2026,
       "month": 2,
-      "quantity": 9316.821000000004,
-      "value_usd": 33820278.17819999,
-      "value_baht": 1048357601.0,
+      "quantity": 9316.910000000003,
+      "value_usd": 33820602.909899995,
+      "value_baht": 1048367667.0,
       "country_count": 91,
       "countries_with_value": 78,
       "unit": "เมตริกตัน"
@@ -130396,9 +130398,9 @@
       "period": "2026-03",
       "year": 2026,
       "month": 3,
-      "quantity": 10463.45,
-      "value_usd": 39263999.948099986,
-      "value_baht": 1214490488.0,
+      "quantity": 10473.45,
+      "value_usd": 39304979.98789999,
+      "value_baht": 1215758058.0,
       "country_count": 98,
       "countries_with_value": 72,
       "unit": "เมตริกตัน"
@@ -130407,9 +130409,9 @@
       "period": "2026-04",
       "year": 2026,
       "month": 4,
-      "quantity": 10096.141999999998,
-      "value_usd": 36450631.06800002,
-      "value_baht": 1179921507.0,
+      "quantity": 10083.211,
+      "value_usd": 35654917.391200006,
+      "value_baht": 1154163937.0,
       "country_count": 105,
       "countries_with_value": 79,
       "unit": "เมตริกตัน"
@@ -130429,9 +130431,9 @@
       "period": "2026-06",
       "year": 2026,
       "month": 6,
-      "quantity": 11877.227999999997,
-      "value_usd": 45865091.3107,
-      "value_baht": 1484845639.0,
+      "quantity": 11878.135999999997,
+      "value_usd": 45869933.4999,
+      "value_baht": 1485002401.0,
       "country_count": 116,
       "countries_with_value": 82,
       "unit": "เมตริกตัน"
@@ -134690,9 +134692,9 @@
       "month": 2,
       "continent_id": "1A",
       "continent_name": "ทวีปเอเชีย",
-      "quantity": 5318.874000000002,
-      "value_usd": 17326505.0522,
-      "value_baht": 537085271.0,
+      "quantity": 5318.963000000002,
+      "value_usd": 17326829.7839,
+      "value_baht": 537095337.0,
       "country_count": 36
     },
     {
@@ -134756,9 +134758,9 @@
       "month": 3,
       "continent_id": "1A",
       "continent_name": "ทวีปเอเชีย",
-      "quantity": 5430.022999999999,
-      "value_usd": 16483312.331500001,
-      "value_baht": 509851927.0,
+      "quantity": 5440.022999999999,
+      "value_usd": 16524292.3713,
+      "value_baht": 511119497.0,
       "country_count": 37
     },
     {
@@ -134833,9 +134835,9 @@
       "month": 4,
       "continent_id": "1A",
       "continent_name": "ทวีปเอเชีย",
-      "quantity": 5186.832999999999,
-      "value_usd": 15115068.722099999,
-      "value_baht": 489280820.0,
+      "quantity": 5173.966999999999,
+      "value_usd": 14319879.2897,
+      "value_baht": 463540220.0,
       "country_count": 40
     },
     {
@@ -134855,9 +134857,9 @@
       "month": 4,
       "continent_id": "1B",
       "continent_name": "ทวีปยุโรป",
-      "quantity": 1434.612,
-      "value_usd": 6438402.316400001,
-      "value_baht": 208413658.0,
+      "quantity": 1434.547,
+      "value_usd": 6437878.072000001,
+      "value_baht": 208396688.0,
       "country_count": 29
     },
     {
@@ -134987,9 +134989,9 @@
       "month": 6,
       "continent_id": "1A",
       "continent_name": "ทวีปเอเชีย",
-      "quantity": 5974.650000000002,
-      "value_usd": 22215060.88550001,
-      "value_baht": 719194824.0,
+      "quantity": 5974.613000000002,
+      "value_usd": 22215115.095300008,
+      "value_baht": 719196579.0,
       "country_count": 40
     },
     {
@@ -134998,9 +135000,9 @@
       "month": 6,
       "continent_id": "1C",
       "continent_name": "ทวีปอเมริกาเหนือ",
-      "quantity": 3754.916,
-      "value_usd": 15194481.7473,
-      "value_baht": 491909191.0,
+      "quantity": 3755.861,
+      "value_usd": 15199269.7267,
+      "value_baht": 492064198.0,
       "country_count": 9
     },
     {
@@ -222710,8 +222712,8 @@
       "countryName": "เกาหลีใต้",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 44828886.0,
-      "quantity": 587.241
+      "value": 44838952.0,
+      "quantity": 587.33
     },
     {
       "period": "2026-02",
@@ -223906,8 +223908,8 @@
       "countryName": "อินเดีย",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 47900177.0,
-      "quantity": 436.628
+      "value": 49167747.0,
+      "quantity": 446.628
     },
     {
       "period": "2026-03",
@@ -225136,19 +225138,6 @@
       "year": 2026,
       "month": 4,
       "quarter": 2,
-      "countryId": "CN",
-      "countryCode": "CN",
-      "countryName": "จีน",
-      "continentId": "1A",
-      "continentName": "ทวีปเอเชีย",
-      "value": 105318723.0,
-      "quantity": 480.203
-    },
-    {
-      "period": "2026-04",
-      "year": 2026,
-      "month": 4,
-      "quarter": 2,
       "countryId": "IN",
       "countryCode": "IN",
       "countryName": "อินเดีย",
@@ -225156,6 +225145,19 @@
       "continentName": "ทวีปเอเชีย",
       "value": 102902944.0,
       "quantity": 880.53
+    },
+    {
+      "period": "2026-04",
+      "year": 2026,
+      "month": 4,
+      "quarter": 2,
+      "countryId": "CN",
+      "countryCode": "CN",
+      "countryName": "จีน",
+      "continentId": "1A",
+      "continentName": "ทวีปเอเชีย",
+      "value": 79575706.0,
+      "quantity": 467.333
     },
     {
       "period": "2026-04",
@@ -225284,8 +225286,8 @@
       "countryName": "มาเลเซีย",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 20725682.0,
-      "quantity": 235.565
+      "value": 20728099.0,
+      "quantity": 235.569
     },
     {
       "period": "2026-04",
@@ -225323,8 +225325,8 @@
       "countryName": "เยอรมนี",
       "continentId": "1B",
       "continentName": "ทวีปยุโรป",
-      "value": 15325191.0,
-      "quantity": 121.457
+      "value": 15308221.0,
+      "quantity": 121.392
     },
     {
       "period": "2026-04",
@@ -228053,8 +228055,8 @@
       "countryName": "แคนาดา",
       "continentId": "1C",
       "continentName": "ทวีปอเมริกาเหนือ",
-      "value": 41943488.0,
-      "quantity": 418.998
+      "value": 42098495.0,
+      "quantity": 419.943
     },
     {
       "period": "2026-06",
@@ -228066,8 +228068,8 @@
       "countryName": "เกาหลีใต้",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 41803807.0,
-      "quantity": 788.192
+      "value": 41805562.0,
+      "quantity": 788.155
     },
     {
       "period": "2026-06",
@@ -236512,30 +236514,30 @@
       "year": 2026,
       "month": 2,
       "quarter": 1,
-      "value": 1048357601.0,
-      "quantity": 9316.821000000004,
-      "ytdValue": 2420984792.0,
-      "ytdQuantity": 20183.76900000001
+      "value": 1048367667.0,
+      "quantity": 9316.910000000003,
+      "ytdValue": 2420994858.0,
+      "ytdQuantity": 20183.85800000001
     },
     {
       "period": "2026-03",
       "year": 2026,
       "month": 3,
       "quarter": 1,
-      "value": 1214490488.0,
-      "quantity": 10463.45,
-      "ytdValue": 3635475280.0,
-      "ytdQuantity": 30647.219000000012
+      "value": 1215758058.0,
+      "quantity": 10473.45,
+      "ytdValue": 3636752916.0,
+      "ytdQuantity": 30657.30800000001
     },
     {
       "period": "2026-04",
       "year": 2026,
       "month": 4,
       "quarter": 2,
-      "value": 1179921507.0,
-      "quantity": 10096.141999999998,
-      "ytdValue": 4815396787.0,
-      "ytdQuantity": 40743.36100000001
+      "value": 1154163937.0,
+      "quantity": 10083.211,
+      "ytdValue": 4790916853.0,
+      "ytdQuantity": 40740.519000000015
     },
     {
       "period": "2026-05",
@@ -236544,18 +236546,18 @@
       "quarter": 2,
       "value": 1297638534.0,
       "quantity": 10706.535000000003,
-      "ytdValue": 6113035321.0,
-      "ytdQuantity": 51449.896000000015
+      "ytdValue": 6088555387.0,
+      "ytdQuantity": 51447.05400000002
     },
     {
       "period": "2026-06",
       "year": 2026,
       "month": 6,
       "quarter": 2,
-      "value": 1484845639.0,
-      "quantity": 11877.227999999997,
-      "ytdValue": 7597880960.0,
-      "ytdQuantity": 63327.12400000001
+      "value": 1485002401.0,
+      "quantity": 11878.135999999997,
+      "ytdValue": 7573557788.0,
+      "ytdQuantity": 63325.19000000001
     },
     {
       "period": "2026-07",
@@ -236564,8 +236566,8 @@
       "quarter": 3,
       "value": 1337273477.0,
       "quantity": 11520.239000000001,
-      "ytdValue": 8935154437.0,
-      "ytdQuantity": 74847.36300000001
+      "ytdValue": 8910831265.0,
+      "ytdQuantity": 74845.42900000002
     },
     {
       "period": "2026-08",
@@ -236574,8 +236576,8 @@
       "quarter": 3,
       "value": 1402700276.0,
       "quantity": 11605.143999999995,
-      "ytdValue": 10337854713.0,
-      "ytdQuantity": 86452.50700000001
+      "ytdValue": 10313531541.0,
+      "ytdQuantity": 86450.573
     },
     {
       "period": "2026-09",
@@ -236584,8 +236586,8 @@
       "quarter": 3,
       "value": 1356361475.0,
       "quantity": 12105.209,
-      "ytdValue": 11694216188.0,
-      "ytdQuantity": 98557.71600000001
+      "ytdValue": 11669893016.0,
+      "ytdQuantity": 98555.782
     },
     {
       "period": "2026-10",
@@ -236594,8 +236596,8 @@
       "quarter": 4,
       "value": 1568396894.0,
       "quantity": 11687.309999999992,
-      "ytdValue": 13262613082.0,
-      "ytdQuantity": 110245.026
+      "ytdValue": 13238289910.0,
+      "ytdQuantity": 110243.092
     }
   ],
   "validation_rows": [
@@ -237336,9 +237338,9 @@
       "country_rows": 91,
       "countries_with_value": 78,
       "source_world_row_available": false,
-      "sum_value_baht": 1048357601.0,
-      "sum_value_usd": 33820278.1782,
-      "sum_quantity": 9316.821,
+      "sum_value_baht": 1048367667.0,
+      "sum_value_usd": 33820602.9099,
+      "sum_quantity": 9316.91,
       "unmapped_country_count": 0,
       "status": "ok",
       "validation_note": "World total is aggregated from country rows because the official Open Data API returns country rows only."
@@ -237348,9 +237350,9 @@
       "country_rows": 98,
       "countries_with_value": 72,
       "source_world_row_available": false,
-      "sum_value_baht": 1214490488.0,
-      "sum_value_usd": 39263999.9481,
-      "sum_quantity": 10463.45,
+      "sum_value_baht": 1215758058.0,
+      "sum_value_usd": 39304979.9879,
+      "sum_quantity": 10473.45,
       "unmapped_country_count": 0,
       "status": "ok",
       "validation_note": "World total is aggregated from country rows because the official Open Data API returns country rows only."
@@ -237360,9 +237362,9 @@
       "country_rows": 105,
       "countries_with_value": 79,
       "source_world_row_available": false,
-      "sum_value_baht": 1179921507.0,
-      "sum_value_usd": 36450631.068,
-      "sum_quantity": 10096.142,
+      "sum_value_baht": 1154163937.0,
+      "sum_value_usd": 35654917.3912,
+      "sum_quantity": 10083.211,
       "unmapped_country_count": 0,
       "status": "ok",
       "validation_note": "World total is aggregated from country rows because the official Open Data API returns country rows only."
@@ -237384,9 +237386,9 @@
       "country_rows": 116,
       "countries_with_value": 82,
       "source_world_row_available": false,
-      "sum_value_baht": 1484845639.0,
-      "sum_value_usd": 45865091.3107,
-      "sum_quantity": 11877.228,
+      "sum_value_baht": 1485002401.0,
+      "sum_value_usd": 45869933.4999,
+      "sum_quantity": 11878.136,
       "unmapped_country_count": 0,
       "status": "ok",
       "validation_note": "World total is aggregated from country rows because the official Open Data API returns country rows only."
